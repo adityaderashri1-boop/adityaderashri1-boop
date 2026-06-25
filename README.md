@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**adityaderashri1-boop/adityaderashri1-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aditya Derashri 👋
 
-Here are some ideas to get you started:
+🎓 BBA Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Aspiring Data Analyst
+
+## Skills
+- Excel
+- SQL
+- Power BI
+- Data Analysis
+
+## Current Focus
+- Building Data Analytics Projects
+- Learning SQL
+- Learning Power BI
+
+## Projects
+- SQL Practice Repository
+- Excel Dashboard Projects
+- Power BI Projects
+
+## Career Goal
+To secure a Data Analyst Internship or Entry-Level Data Analyst role.
+
+## Connect With Me
+LinkedIn: Add your LinkedIn profile here
